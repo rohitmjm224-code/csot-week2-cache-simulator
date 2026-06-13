@@ -1,0 +1,56 @@
+# ==========================================
+# Toolchain & Build Artifacts
+# ==========================================
+build/
+build-judge/
+bin/
+obj/
+out/
+Makefile
+CMakeCache.txt
+CMakeFiles/
+CMakeCheckOutputs/
+cmake_install.cmake
+install_manifest.txt
+
+# Compiled Libraries & Executables
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+cache_sim_runner
+
+# ==========================================
+# Memory Traces & Benchmark Data
+# ==========================================
+# Block all trace data by default to prevent pushing gigabytes of logs
+data/*.trace
+data/*.trace.gz
+data/large.trace
+
+# Explicitly whitelist the small 14-access golden verification files
+!data/tiny.trace
+!data/tiny.stats.json
+
+# ==========================================
+# Performance Profiling & Debug Logs
+# ==========================================
+perf.data
+perf.data.old
+gmon.out
+*.log
+*.stats.json
+!data/tiny.stats.json
+got_tiny.json
+
+# ==========================================
+# IDEs, Editors, & OS Garbage
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
